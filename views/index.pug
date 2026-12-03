@@ -7,5 +7,36 @@ html
         link(rel="stylesheet", href="/css/style.css")
 
     body
-        h1 Round 12 Boxing
-        p Boxing gear for every round.
+        include includes/navbar
+
+        div.hero
+            div.hero-text
+                h1 TRAIN HARD. STAY READY.
+                p Boxing gear for every round.
+                a.shop-button(href="/products") SHOP NOW
+
+            div.hero-image
+                p HERO IMAGE / BOXER
+
+        div.featured
+            h2 Featured Products
+
+            div.product-row
+
+                div.product-card
+                    div.product-image PRODUCT IMAGE
+                    h3 Boxing Gloves
+                    p $69.99
+                    button Add to Cart
+
+                div.product-card
+                    div.product-image PRODUCT IMAGE
+                    h3 Hand Wraps
+                    p $14.99
+                    button Add to Cart
+
+                div.product-card
+                    div.product-image PRODUCT IMAGE
+                    h3 Heavy Bag
+                    p $129.99
+                    button Add to Cart
