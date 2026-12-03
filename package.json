@@ -1,0 +1,25 @@
+{
+  "name": "round12boxing",
+  "version": "1.0.0",
+  "description": "CSC 317 Term Project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mack0b10/Round12Boxing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mack0b10/Round12Boxing/issues"
+  },
+  "homepage": "https://github.com/mack0b10/Round12Boxing#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "pug": "^3.0.4"
+  }
+}
