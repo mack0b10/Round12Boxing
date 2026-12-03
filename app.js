@@ -13,6 +13,14 @@ app.get("/", (req, res) => {
     res.render("index");
 });
 
+app.get("/products", (req, res) => {
+    res.render("products");
+});
+
+app.get("/product", (req, res) => {
+    res.render("product");
+});
+
 app.listen(port, () => {
     console.log(`http://localhost:${port}`);
 });
