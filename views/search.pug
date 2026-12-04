@@ -1,0 +1,28 @@
+doctype html
+html
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        title Search - Round 12 Boxing
+        link(rel="stylesheet", href="/css/style.css")
+
+    body
+        include includes/navbar
+
+        div.info-page
+            h1 Search Products
+            p Find the right gear for your next round.
+
+            div.search-box
+                form(action="/search" method="GET")
+                    input(type="search" name="q" placeholder="Search boxing gear..." aria-label="Search products")
+                    button(type="submit") Search
+
+            h2 Popular Categories
+
+            div.search-categories
+                a(href="/products") Boxing Gloves
+                a(href="/products") Training Equipment
+                a(href="/products") Protective Gear
+                a(href="/products") Clothing
+                a(href="/products") Accessories

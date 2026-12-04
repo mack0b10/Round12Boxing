@@ -409,3 +409,84 @@ body {
         box-sizing: border-box;
     }
 }
+
+/* About and FAQ pages */
+
+.info-page {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 30px;
+}
+
+.info-page h1 {
+    font-size: 40px;
+}
+
+.info-box {
+    background-color: #1d1d1d;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-left: 4px solid #d71920;
+    line-height: 1.8;
+}
+
+.info-box h2 {
+    margin-top: 0;
+}
+
+.info-box a {
+    color: white;
+}
+
+.info-box summary {
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.info-box summary:hover {
+    color: #d71920;
+}
+
+
+/* Search page */
+
+.search-box form {
+    display: flex;
+    gap: 10px;
+    margin: 30px 0;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 15px;
+    background-color: #292929;
+    color: white;
+    border: 1px solid #444;
+}
+
+.search-box button {
+    padding: 15px 25px;
+    background-color: #d71920;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.search-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.search-categories a {
+    padding: 15px 20px;
+    background-color: #1d1d1d;
+    color: white;
+    text-decoration: none;
+    border: 1px solid #444;
+}
+
+.search-categories a:hover {
+    background-color: #d71920;
+}

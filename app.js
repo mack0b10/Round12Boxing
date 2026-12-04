@@ -41,6 +41,18 @@ app.get("/profile", (req, res) => {
     res.render("profile");
 });
 
+app.get("/about", (req, res) => {
+    res.render("about");
+});
+
+app.get("/faq", (req, res) => {
+    res.render("faq");
+});
+
+app.get("/search", (req, res) => {
+    res.render("search");
+});
+
 app.listen(port, () => {
     console.log(`http://localhost:${port}`);
 });
