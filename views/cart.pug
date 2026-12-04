@@ -1,0 +1,33 @@
+doctype html
+html
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        title Cart - Round 12 Boxing
+        link(rel="stylesheet", href="/css/style.css")
+
+    body
+        include includes/navbar
+
+        div.cart-page
+
+            h1 Your Cart
+
+            div.cart-item
+
+                div.cart-image
+                    p PRODUCT IMAGE
+
+                div.cart-info
+                    h3 Training Gloves
+                    p $69.99
+                    p Quantity: 1
+                    button Remove
+
+            div.cart-summary
+                h2 Order Summary
+                p Subtotal: $69.99
+                p Shipping: $10.00
+                h3 Total: $79.99
+
+                a.checkout-button(href="/checkout") Proceed to Checkout

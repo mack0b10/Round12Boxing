@@ -21,6 +21,10 @@ app.get("/product", (req, res) => {
     res.render("product");
 });
 
+app.get("/cart", (req, res) => {
+    res.render("cart");
+});
+
 app.listen(port, () => {
     console.log(`http://localhost:${port}`);
 });
