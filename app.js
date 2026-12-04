@@ -14,11 +14,21 @@ app.get("/", (req, res) => {
 });
 
 app.get("/products", (req, res) => {
-    res.render("products");
+    res.render("products", { products });
 });
 
 app.get("/product", (req, res) => {
-    res.render("product");
+    res.redirect("/products/training-gloves");
+});
+
+app.get("/products/:id", (req, res) => {
+    const product = products.find(p => p.id === req.params.id);
+
+    if (!product) {
+        return res.status(404).send("Product not found");
+    }
+
+    res.render("products/detail", { product });
 });
 
 app.get("/cart", (req, res) => {
