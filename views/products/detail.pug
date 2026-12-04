@@ -10,9 +10,11 @@ html
         include ../includes/navbar
 
         div.product-details
-
             div.product-detail-image
-                p PRODUCT IMAGE
+                if product.image
+                    img(src=product.image alt=product.name)
+                else
+                    p PRODUCT IMAGE
 
             div.product-info
                 h1= product.name
