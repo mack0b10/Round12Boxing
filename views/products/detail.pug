@@ -3,11 +3,11 @@ html
     head
         meta(charset="UTF-8")
         meta(name="viewport", content="width=device-width, initial-scale=1.0")
-        title Product Details - Round 12 Boxing
+        title= product.name + " - Round 12 Boxing"
         link(rel="stylesheet", href="/css/style.css")
 
     body
-        include includes/navbar
+        include ../includes/navbar
 
         div.product-details
 
@@ -15,14 +15,12 @@ html
                 p PRODUCT IMAGE
 
             div.product-info
-                h1 Training Gloves
-                p.product-price $69.99
+                h1= product.name
+                p.product-price= "$" + product.price.toFixed(2)
+
+                p Quality boxing equipment from Round 12 Boxing.
+
+                a.product-link(href="/cart") Add to Cart
 
                 p
-                    Durable boxing gloves designed for training,
-                    bag work, and everyday practice.
-
-                p
-                    Category: Boxing Gloves
-
-                button Add to Cart
+                    a.product-link(href="/products") Back to Products
