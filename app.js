@@ -29,6 +29,10 @@ app.get("/checkout", (req, res) => {
     res.render("checkout");
 });
 
+app.get("/login", (req, res) => {
+    res.render("login");
+});
+
 app.listen(port, () => {
     console.log(`http://localhost:${port}`);
 });
