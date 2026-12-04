@@ -33,6 +33,14 @@ app.get("/login", (req, res) => {
     res.render("login");
 });
 
+app.get("/register", (req, res) => {
+    res.render("register");
+});
+
+app.get("/profile", (req, res) => {
+    res.render("profile");
+});
+
 app.listen(port, () => {
     console.log(`http://localhost:${port}`);
 });

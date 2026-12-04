@@ -337,3 +337,75 @@ body {
     color: #d71920;
     text-decoration: none;
 }
+
+/* Profile page */
+
+.profile-page {
+    padding: 50px 60px;
+}
+
+.profile-layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.profile-menu {
+    width: 250px;
+    background-color: #1d1d1d;
+    padding: 25px;
+}
+
+.profile-menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 0;
+    border-bottom: 1px solid #444;
+}
+
+.profile-menu a:hover {
+    color: #d71920;
+}
+
+.profile-info {
+    flex: 1;
+    background-color: #1d1d1d;
+    padding: 30px;
+}
+
+.profile-info label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.profile-info input {
+    width: 100%;
+    padding: 12px;
+    background-color: #292929;
+    color: white;
+    border: 1px solid #444;
+    box-sizing: border-box;
+}
+
+.profile-info button {
+    margin-top: 25px;
+    padding: 12px 20px;
+    background-color: #d71920;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .profile-layout {
+        flex-direction: column;
+    }
+
+    .profile-menu,
+    .profile-info {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
