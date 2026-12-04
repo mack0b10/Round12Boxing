@@ -1,0 +1,60 @@
+doctype html
+html
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        title Checkout - Round 12 Boxing
+        link(rel="stylesheet", href="/css/style.css")
+
+    body
+        include includes/navbar
+
+        div.checkout-page
+            h1 Checkout
+            p Mock checkout - no real payments are processed.
+
+            div.checkout-layout
+
+                div.checkout-form
+                    h2 Shipping Information
+
+                    form
+                        label Full Name
+                        input(type="text" placeholder="Full Name")
+
+                        label Email
+                        input(type="email" placeholder="Email Address")
+
+                        label Address
+                        input(type="text" placeholder="Street Address")
+
+                        label City
+                        input(type="text" placeholder="City")
+
+                        label State
+                        input(type="text" placeholder="State")
+
+                        label ZIP Code
+                        input(type="text" placeholder="ZIP Code")
+
+                        h2 Payment Information
+
+                        label Card Number
+                        input(type="text" placeholder="0000 0000 0000 0000" disabled)
+
+                        label Expiration Date
+                        input(type="text" placeholder="MM/YY" disabled)
+
+                        label CVV
+                        input(type="text" placeholder="123" disabled)
+
+                        button(type="button") Place Order
+
+                div.checkout-summary
+                    h2 Order Summary
+                    p Training Gloves
+                    p Quantity: 1
+                    p Subtotal: $69.99
+                    p Shipping: $10.00
+                    hr
+                    h3 Total: $79.99
