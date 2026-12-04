@@ -1,0 +1,40 @@
+doctype html
+html
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        title Profile - Round 12 Boxing
+        link(rel="stylesheet", href="/css/style.css")
+
+    body
+        include includes/navbar
+
+        div.profile-page
+            h1 My Profile
+
+            div.profile-layout
+
+                div.profile-menu
+                    h2 My Account
+                    a(href="/profile") Account Information
+                    a(href="/cart") My Cart
+                    a(href="/products") Continue Shopping
+                    a(href="/login") Logout
+
+                div.profile-info
+                    h2 Account Information
+
+                    form
+                        label(for="name") Full Name
+                        input#name(type="text" value="Sample Customer")
+
+                        label(for="email") Email
+                        input#email(type="email" value="customer@example.com")
+
+                        label(for="address") Shipping Address
+                        input#address(type="text" placeholder="Enter your address")
+
+                        button(type="button") Save Changes
+
+                    h2 Order History
+                    p No previous orders.
