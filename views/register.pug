@@ -9,28 +9,14 @@ html
     body
         include includes/navbar
 
-        div.login-page
-            div.login-box
-                h1 Create an Account
-                p Join the Round 12 Boxing community.
+        div.auth-page
+            h1 Create Account
 
-                form
-                    label(for="first-name") First Name
-                    input#first-name(type="text" placeholder="First Name" required)
+            form(action="/register" method="POST")
+                label(for="name") Name
+                input#name(type="text" name="name" required)
 
-                    label(for="last-name") Last Name
-                    input#last-name(type="text" placeholder="Last Name" required)
+                label(for="password") Password
+                input#password(type="password" name="password" required)
 
-                    label(for="email") Email
-                    input#email(type="email" placeholder="Email Address" required)
-
-                    label(for="password") Password
-                    input#password(type="password" placeholder="Password" required)
-
-                    label(for="confirm-password") Confirm Password
-                    input#confirm-password(type="password" placeholder="Confirm Password" required)
-
-                    button(type="button") Create Account
-
-                p Already have an account?
-                a(href="/login") Login
+                button(type="submit") Register

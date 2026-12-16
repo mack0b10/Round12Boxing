@@ -9,19 +9,18 @@ html
     body
         include includes/navbar
 
-        div.login-page
-            div.login-box
-                h1 Welcome Back
-                p Log in to your Round 12 account.
+        div.auth-page
+            h1 Login
 
-                form
-                    label(for="email") Email
-                    input#email(type="email" placeholder="Email Address" required)
+            form(action="/login" method="POST")
+                label(for="name") Name
+                input#name(type="text" name="name" required)
 
-                    label(for="password") Password
-                    input#password(type="password" placeholder="Password" required)
+                label(for="password") Password
+                input#password(type="password" name="password" required)
 
-                    button(type="button") Login
+                button(type="submit") Login
 
-                p Don't have an account?
-                a(href="/register") Create an Account
+            p
+                | Don't have an account? 
+                a(href="/register") Register

@@ -10,31 +10,9 @@ html
         include includes/navbar
 
         div.profile-page
-            h1 My Profile
+            h1 User Profile
 
-            div.profile-layout
+            p Welcome, #{name}
 
-                div.profile-menu
-                    h2 My Account
-                    a(href="/profile") Account Information
-                    a(href="/cart") My Cart
-                    a(href="/products") Continue Shopping
-                    a(href="/login") Logout
-
-                div.profile-info
-                    h2 Account Information
-
-                    form
-                        label(for="name") Full Name
-                        input#name(type="text" value="Sample Customer")
-
-                        label(for="email") Email
-                        input#email(type="email" value="customer@example.com")
-
-                        label(for="address") Shipping Address
-                        input#address(type="text" placeholder="Enter your address")
-
-                        button(type="button") Save Changes
-
-                    h2 Order History
-                    p No previous orders.
+            form(action="/logout" method="POST")
+                button(type="submit") Log Out
