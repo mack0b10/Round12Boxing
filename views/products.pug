@@ -12,20 +12,21 @@ html
         div.products-page
             h1 All Boxing Gear
 
-            div.filters
-                button Category
-                button Price
-                button Sort By
-
             div.product-grid
                 each product in products
                     div.product-card
-                        div.product-image
-                            if product.image
-                                img(src=product.image alt=product.name)
-                            else
-                                p PRODUCT IMAGE
+
+                        if product.image
+                            img(
+                                src=product.image
+                                alt=product.name
+                            )
+                        else
+                            div.product-image PRODUCT IMAGE
 
                         h3= product.name
-                        p= "$" + product.price.toFixed(2)
-                        a.product-link(href="/products/" + product.id) View Product
+
+                        p $#{product.price.toFixed(2)}
+
+                        a.product-link(href="/products/" + product.id)
+                            | View Product

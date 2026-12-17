@@ -3,26 +3,40 @@ html
     head
         meta(charset="UTF-8")
         meta(name="viewport", content="width=device-width, initial-scale=1.0")
-        title= product.name + " - Round 12 Boxing"
+        title #{product.name} - Round 12 Boxing
         link(rel="stylesheet", href="/css/style.css")
 
     body
         include ../includes/navbar
 
         div.product-details
+
             div.product-detail-image
                 if product.image
-                    img(src=product.image alt=product.name)
+                    img(
+                        src=product.image
+                        alt=product.name
+                    )
                 else
                     p PRODUCT IMAGE
 
             div.product-info
                 h1= product.name
-                p.product-price= "$" + product.price.toFixed(2)
 
-                p Quality boxing equipment from Round 12 Boxing.
+                p.product-price
+                    | $#{product.price.toFixed(2)}
 
-                a.product-link(href="/cart") Add to Cart
+                if product.description
+                    p= product.description
 
-                p
-                    a.product-link(href="/products") Back to Products
+                if product.category
+                    p Category: #{product.category}
+
+                form(
+                    action="/cart/add/" + product.id
+                    method="POST"
+                )
+                    button(type="submit") Add to Cart
+
+                a.shop-button(href="/products")
+                    | Back to Products

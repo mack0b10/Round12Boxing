@@ -10,9 +10,7 @@ html
         include includes/navbar
 
         div.profile-page
-            h1 User Profile
-
-            p Welcome, #{name}
-
+            h1 WELCOME #{name.toUpperCase()}
+            
             form(action="/logout" method="POST")
                 button(type="submit") Log Out
