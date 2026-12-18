@@ -9,17 +9,34 @@ html
     body
         include includes/navbar
 
-        div.hero
-            div.hero-text
-                h1 TRAIN HARD. STAY READY.
-                p Boxing gear for every round.
-                a.shop-button(href="/products") SHOP NOW
+        section.hero-modern
+            div.hero-overlay
 
-            div.hero-image
-                p HERO IMAGE / BOXER
+                div.hero-copy
+                    p.hero-kicker ROUND 12 BOXING
 
-        div.featured
-            h2 Featured Products
+                    h1
+                        | GEAR
+                        br
+                        | UP.
+
+                    p.hero-subtitle TRAIN / SPAR / COMPETE
+
+                    p.hero-description
+                        | Premium boxing gear for every level,
+                        | from your first round to championship distance.
+
+                    div.hero-buttons
+                        a.primary-button(href="/products")
+                            | SHOP GEAR
+
+                        a.secondary-button(href="/products")
+                            | EXPLORE PRODUCTS
+
+        section.featured
+            div.section-heading
+                p OUR PICKS
+                h2 Featured Products
 
             div.product-row
 
@@ -28,27 +45,36 @@ html
                         src="/images/products/training-gloves.png"
                         alt="Training Gloves"
                     )
-                    h3 Training Gloves
-                    p $69.99
-                    a.product-link(href="/products/training-gloves")
-                        | View Product
+
+                    div.product-card-content
+                        h3 Training Gloves
+                        p $69.99
+
+                        a.product-link(href="/products/training-gloves")
+                            | View Product
 
                 div.product-card
                     img(
                         src="/images/products/hand-wraps.png"
                         alt="Hand Wraps"
                     )
-                    h3 Hand Wraps
-                    p $14.99
-                    a.product-link(href="/products/hand-wraps")
-                        | View Product
+
+                    div.product-card-content
+                        h3 Hand Wraps
+                        p $14.99
+
+                        a.product-link(href="/products/hand-wraps")
+                            | View Product
 
                 div.product-card
                     img(
                         src="/images/products/heavy-bag.png"
                         alt="Heavy Bag"
                     )
-                    h3 Heavy Bag
-                    p $129.99
-                    a.product-link(href="/products/heavy-bag")
-                        | View Product
+
+                    div.product-card-content
+                        h3 Heavy Bag
+                        p $129.99
+
+                        a.product-link(href="/products/heavy-bag")
+                            | View Product
